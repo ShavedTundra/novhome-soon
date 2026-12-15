@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>NOVHOME</title>
+	<style>
+		/* Page « en construction » de join-novhome.com jusqu'à la bascule d'adresse (décision 0032, ticket #42).
+			HTML et CSS inline seulement : ni script, ni cookie, ni formulaire, ni ressource externe ;
+			la police et le logo sont des copies conformes du thème (wp-content/themes/novhome/assets).
+			Jetons de DESIGN.md : Bleu NOVHOME, Fuchsia NOVHOME, Encre 900 / 600 / 200, blanc. */
+
+		@font-face {
+			font-family: "Montserrat";
+			font-style: normal;
+			font-weight: 100 900;
+			font-display: swap;
+			src: url("montserrat-latin.woff2") format("woff2");
+		}
+
+		:root {
+			--brand: #003087;
+			--accent: #da1984;
+			--ink-900: #0d172b;
+			--ink-600: #47556c;
+			--ink-200: #e3e8f0;
+			--white: #ffffff;
+			--gutter: 20px;
+		}
+
+		body {
+			display: flex;
+			flex-direction: column;
+			min-height: 100vh;
+			min-height: 100svh;
+			margin: 0;
+			background: var(--white);
+			color: var(--ink-900);
+			font-family: "Montserrat", Arial, sans-serif;
+			font-size: 16px;
+			line-height: 1.6;
+		}
+
+		/* En-tête blanc, logo bleu, filet Encre 200 : comme celui du thème. */
+		.site-header {
+			padding: 16px var(--gutter);
+			border-bottom: 1px solid var(--ink-200);
+		}
+
+		.site-header img {
+			display: block;
+			width: auto;
+			height: 34px;
+		}
+
+		/* Le message, centré, sous le seul accent Fuchsia de la page : un filet de 3 px. */
+		.site-main {
+			flex: 1;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			padding: 48px var(--gutter);
+			text-align: center;
+		}
+
+		.site-main h1 {
+			max-width: 720px;
+			margin: 0;
+			font-size: 28px;
+			font-weight: 700;
+			line-height: 1.2;
+			text-wrap: balance;
+		}
+
+		.site-main h1::before {
+			content: "";
+			display: block;
+			width: 48px;
+			height: 3px;
+			margin: 0 auto 24px;
+			background: var(--accent);
+		}
+
+		/* Le nom de domaine ne se coupe pas après son trait d'union ; le texte reste celui du ticket. */
+		.domain {
+			white-space: nowrap;
+		}
+
+		/* Ligne légale sous le filet de la marque, comme la barre légale du pied de page du thème. */
+		.site-footer {
+			padding: 20px var(--gutter) 24px;
+			border-top: 1px solid var(--brand);
+			color: var(--ink-600);
+			font-size: 14px;
+			line-height: 1.55;
+			text-align: center;
+		}
+
+		.site-footer p {
+			margin: 0;
+		}
+
+		@media (min-width: 780px) {
+
+			:root {
+				--gutter: 48px;
+			}
+
+			.site-header {
+				padding-top: 20px;
+				padding-bottom: 20px;
+			}
+
+			.site-header img {
+				height: 46px;
+			}
+
+			.site-main {
+				padding-top: 72px;
+				padding-bottom: 72px;
+			}
+
+			.site-main h1 {
+				font-size: 36px;
+			}
+
+		}
+	</style>
+</head>
+<body>
+	<header class="site-header">
+		<img src="logo-horizontal.png" width="770" height="246" alt="NOVHOME">
+	</header>
+	<main class="site-main">
+		<h1>Le site <span class="domain">join-novhome.com</span> est en construction. À très bientôt.</h1>
+	</main>
+	<footer class="site-footer">
+		<p>NOVHOME · SIRET : en cours d'immatriculation · Hébergeur : GitHub, Inc. (États-Unis)</p>
+	</footer>
+</body>
+</html>
